@@ -1,4 +1,4 @@
-# Installation
+##  Installation
 In order to get started with SuperLinq simply install the NuGet package in your project:
 
 _install-package InfoBridge.SuperLinq_
@@ -7,4 +7,20 @@ SuperLinq only works with the SuperOffice NetServer Services. Setting this up is
 
 After you verified that you have successfully authenticated with the NetServer services you can move on to the next section.
 
-# Query a single table
+## Query a single table
+SuperLinq comes with a class for each table in the SuperOffice database. These classes are located in the namespace InfoBridge.SuperLinq.Core.Models. Each class model is a direct copy of a table in the SuperOffice database with all columns. These models can used to both generate the query and to parse/return the results.
+
+The base for all LINQ queries is the InfoBridge.SuperLinq.Core.Queryable class. By creating a new instance of the Queryable class and specifying a model (table) you can initiate the query building.
+
+In the example below we query the person table and fetch all persons for a company with id '2':
+
+```c#
+using InfoBridge.SuperLinq.Core;
+using InfoBridge.SuperLinq.Core.Models;
+
+...
+
+List<Person> contactPersons = new Queryable<Person>()
+    .Where(person => person.ContactId == 2)
+    .ToList();
+```
