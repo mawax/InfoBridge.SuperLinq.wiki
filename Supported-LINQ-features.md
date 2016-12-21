@@ -10,3 +10,5 @@ The LINQ provider supports the following LINQ features:
 * Single, SingleOrDefault
 * Take
 * Skip
+
+Make sure to also check out the current [[limitations|Limitations]].
