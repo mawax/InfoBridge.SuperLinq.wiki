@@ -38,7 +38,7 @@ Check out the other [[query examples|Query comparison]].
 In certain cases it could be useful to query other tables than those supplied in InfoBridge.SuperLinq.Core.Models, for example for querying custom tables, for efficient querying on multiple tables or for [[querying archive providers|Query archive providers]].
 
 The custom class has the following requirements:
-* Implement the interface InfoBridge.SuperLinq.Core.ModelBase.ISoModel
+* Implement the interface InfoBridge.SuperLinq.Core.ModelBase.IModel
 * Public
 * Decorated with the attribute InfoBridge.SuperLinq.Core.Attributes.TableInfo which specifies the database name of the table
 * At least one property with public get and set, decorated with InfoBridge.SuperLinq.Core.Attributes.ColumnInfo which specifies the database name of column.
@@ -51,10 +51,10 @@ using InfoBridge.SuperLinq.Core.ModelBase;
 namespace Example
 {
     [TableInfo("y_equipment")]
-    public class Equipment : ISoModel
+    public class Equipment : IModel
     {
         [ColumnInfo("id")]
-        public int PK { get; set; }
+        public int Id { get; set; }
 
         [ColumnInfo("x_name")]
         public string Name { get; set; }
