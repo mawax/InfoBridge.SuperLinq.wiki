@@ -104,3 +104,5 @@ List<ContactSelectionMember> members = new Queryable<ContactSelectionMember>("Co
     .Where(where => where.SelectionId == 488)
     .ToList();
 ```
+
+For more information check out [[querying archive providers|Query archive providers]].
