@@ -56,3 +56,17 @@ And here the person table is joined to the contact table and the name column of 
 [ColumnInfo("person_id.contact_id.name")]
 public string CompanyName { get; set; }
 ```
+
+## Data types
+SuperOffice data types should be mapped to .NET types according to the following table:
+
+| SuperOffice | .NET |
+| --- | --- |
+| Blob | byte[]  |
+| Date/DateTime  | DateTime  |
+| Double | double  |
+| int| int |
+| short  | int |
+| string | string |
+| uint | int |
+| ushort | int |
