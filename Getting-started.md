@@ -69,7 +69,7 @@ The query to get an equipment with the name 'Printer 01' could then look like th
 ```c#
 Equipment eq = new Queryable<Equipment>().FirstOrDefault(e => e.Name == "Printer 01");
 ```
-For more information check out [[custom query models|Customer query models]].
+For more information check out [[custom query models|Custom query models]].
 
 ## Querying archive providers
 SuperLinq will query the dynamic archive provider by default. However, this can be overridden by supplying a archive provider name to the constructor of the InfoBridge.SuperLinq.Core.Queryable class.
