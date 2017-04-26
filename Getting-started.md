@@ -37,12 +37,6 @@ Check out the other [[query examples|Query comparison]].
 ## Custom models
 In certain cases it could be useful to query other tables than those supplied in InfoBridge.SuperLinq.Core.Models, for example for querying custom tables, for efficient querying on multiple tables or for [[querying archive providers|Query archive providers]].
 
-The custom class has the following requirements:
-* Implement the interface InfoBridge.SuperLinq.Core.ModelBase.IModel
-* Public
-* Decorated with the attribute InfoBridge.SuperLinq.Core.Attributes.TableInfo which specifies the database name of the table
-* At least one property with public get and set, decorated with InfoBridge.SuperLinq.Core.Attributes.ColumnInfo which specifies the database name of column.
-
 Example, we have a custom Service table called y_equipment with 2 columns: x_name and x_location. The class should then look like this:
 ```c#
 using InfoBridge.SuperLinq.Core.Attributes;
