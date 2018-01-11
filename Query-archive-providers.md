@@ -1,7 +1,7 @@
-SuperLinq will query the dynamic archive provider by default but this can be overridden so you can specify all archive providers supported by NetServer, found [here](https://community.superoffice.com/documentation/sdk/SO.NetServer.Web.Services/html/33d6146d-b673-4d9a-bddb-21d9e1561e46.htm).
+SuperLinq will query the dynamic archive provider by default but this can be overridden so you can specify all archive providers supported by NetServer, found [here](https://community.superoffice.com/documentation/sdk/SO.NetServer.Web.Services/html/Reference-ArchiveProviders-ArchiveProviders.htm).
 
 ## Example
-Let's say you want to query a selection of persons using the [ContactSelection Archive Provider](https://community.superoffice.com/documentation/sdk/SO.NetServer.Web.Services/html/bf7199fc-a12f-417b-bae9-e4511833ec13.htm). It would just take a simple custom class that implements the IModel interface and specifies one or more of the supported columns:
+Let's say you want to query a selection of persons using the [ContactSelection Archive Provider](https://community.superoffice.com/documentation/sdk/SO.NetServer.Web.Services/html/Reference-ArchiveProviders-ContactSelectionArchiveProvider.htm). It would just take a simple custom class that implements the IModel interface and specifies one or more of the supported columns:
 ```c#
 [TableInfo]
 public class ContactSelectionMember : IModel
